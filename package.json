@@ -27,7 +27,7 @@
     "eslint-config-prettier": "^10.1.9",
     "eslint-plugin-prettier": "^5.5.7",
     "globals": "^17.15.0",
-    "prettier": "^3.10.1"
+    "prettier": "^3.10.2"
   },
   "dependencies": {
     "@fastify/postgres": "^6.1.2",
