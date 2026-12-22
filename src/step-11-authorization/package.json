@@ -6,6 +6,6 @@
     "test": "node --test"
   },
   "dependencies": {
-    "mercurius-auth": "^6.0.0"
+    "mercurius-auth": "^6.0.1"
   }
 }
